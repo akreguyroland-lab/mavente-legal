@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Politique de confidentialité de MaVente, application exploitée par Rolz Digital.">
+  <title>Politique de confidentialité — MaVente</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="topbar"><div class="topbar-inner"><a class="brand" href="../">MaVente</a><nav aria-label="Navigation"><a href="./" aria-current="page">Confidentialité</a><a href="../account-deletion/">Suppression du compte</a></nav></div></header>
+  <main>
+    <p class="eyebrow">Rolz Digital</p>
+    <h1>Politique de confidentialité de MaVente</h1>
+    <p class="meta">Dernière mise à jour : 25 août 2026</p>
+    <p class="lede">MaVente est une application de gestion commerciale exploitée par Rolz Digital, établie à Abidjan, en Côte d’Ivoire. Cette politique explique quelles données sont traitées, pourquoi elles le sont, où elles sont conservées et comment exercer vos droits.</p>
+
+    <h2>1. Responsable et contact</h2>
+    <p>Responsable du service : <strong>Rolz Digital</strong><br>Application : <strong>MaVente</strong><br>Établissement : Abidjan, Côte d’Ivoire<br>Contact confidentialité : <a href="mailto:akreguyroland@gmail.com">akreguyroland@gmail.com</a></p>
+
+    <h2>2. Données traitées</h2>
+    <h3>Compte et authentification</h3>
+    <p>Lors de la création et de l’utilisation d’un compte, MaVente traite l’adresse e-mail, le nom, le numéro de téléphone, les identifiants techniques du compte et de la boutique, ainsi que les données nécessaires à l’authentification et à la gestion des sessions. Le mot de passe est traité par Supabase Auth et n’est pas conservé en clair par MaVente.</p>
+    <h3>Gestion commerciale</h3>
+    <p>MaVente traite les informations saisies par le commerçant concernant sa boutique, ses produits, variantes, prix, coûts, stocks, clients, ventes, paiements, livraisons, dépenses, reçus, modèles de messages et relances.</p>
+    <p>Les fiches clients peuvent contenir un nom, un numéro de téléphone, une adresse, une zone de livraison et des notes. Les ventes peuvent conserver un instantané du nom et du téléphone du client, les articles, montants, modes de paiement, statuts, motifs d’annulation et informations de livraison.</p>
+    <h3>Photos et logo</h3>
+    <p>Les photos de produits et le logo de la boutique restent actuellement stockés localement sur l’appareil. Ils ne sont pas téléversés vers Supabase par la version actuelle de MaVente.</p>
+    <h3>Données techniques</h3>
+    <p>Supabase peut traiter les adresses IP, informations sur le navigateur ou l’appareil, événements de connexion, actualisations de jetons et autres journaux nécessaires à la sécurité et au fonctionnement de l’authentification et des API.</p>
+
+    <h2>3. Finalités</h2>
+    <ul>
+      <li>créer, authentifier et sécuriser le compte ;</li>
+      <li>synchroniser et restaurer les données entre les sessions et appareils ;</li>
+      <li>gérer les produits, stocks, clients, ventes, paiements, dépenses et livraisons ;</li>
+      <li>produire des reçus et exports demandés par l’utilisateur ;</li>
+      <li>afficher des alertes et notifications locales facultatives ;</li>
+      <li>prévenir les abus, diagnostiquer les erreurs et protéger le service ;</li>
+      <li>répondre aux demandes d’assistance, d’accès, de rectification ou de suppression.</li>
+    </ul>
+    <p>MaVente n’intègre actuellement aucun SDK publicitaire, aucun outil d’analyse comportementale et aucun outil de profilage marketing. Rolz Digital ne vend pas les données personnelles.</p>
+
+    <h2>4. Stockage et sécurité</h2>
+    <p>Une copie locale est conservée dans une base SQLite sur Android et iOS, ou dans le stockage du navigateur pour la version web. Les comptes et les données métier synchronisées sont hébergés par Supabase, prestataire technique de Rolz Digital.</p>
+    <p>Les communications avec Supabase utilisent HTTPS. L’accès aux données métier est protégé par des règles de sécurité au niveau des lignes, fondées sur l’appartenance à la boutique. Les clés administratives de Supabase ne sont pas intégrées dans l’application.</p>
+
+    <h2>5. Destinataires et services externes</h2>
+    <p>Supabase traite les données nécessaires à l’hébergement, la base de données, l’authentification et l’exécution sécurisée des fonctions serveur.</p>
+    <p>Lorsque l’utilisateur choisit volontairement une action externe :</p>
+    <ul>
+      <li>un numéro et un message prérempli peuvent être ouverts dans WhatsApp ;</li>
+      <li>une adresse peut être ouverte dans Google Maps ;</li>
+      <li>un numéro peut être ouvert dans l’application téléphone ;</li>
+      <li>un reçu ou export peut être partagé ou imprimé avec l’application choisie par l’utilisateur.</li>
+    </ul>
+    <p>Ces services appliquent alors leurs propres politiques. MaVente n’envoie pas automatiquement de message WhatsApp et ne partage pas automatiquement les reçus.</p>
+
+    <h2>6. Caméra, photos et notifications</h2>
+    <p>L’accès à la caméra ou aux photos n’est demandé que lorsque l’utilisateur souhaite ajouter une image. MaVente ne demande pas l’accès au microphone, aux contacts ou à la localisation GPS.</p>
+    <p>Les notifications sont facultatives et produites localement pour signaler notamment des impayés, livraisons, stocks faibles ou commandes à confirmer. Aucun jeton de notification push n’est actuellement transmis à Rolz Digital.</p>
+
+    <h2>7. Conservation</h2>
+    <p>Les données actives sont conservées pendant l’utilisation du compte. Les données locales restent sur l’appareil jusqu’à leur suppression dans MaVente, l’effacement des données de l’application ou sa désinstallation, sous réserve des sauvegardes éventuellement réalisées par le système d’exploitation.</p>
+    <p>Lorsqu’un compte est supprimé, ses données actives sont retirées de la base opérationnelle Supabase et la copie locale est effacée après confirmation du serveur. Supabase conserve des sauvegardes automatiques selon le forfait et les options du projet : aucune sauvegarde automatique incluse pour un projet Free, sept jours de sauvegardes quotidiennes accessibles en Pro, quatorze jours en Team, et une durée dépendant du contrat ou de la configuration pour Enterprise et la restauration à un instant donné. Une donnée supprimée peut donc rester temporairement présente dans une sauvegarde antérieure jusqu’à l’expiration du cycle applicable, sans être utilisée dans le fonctionnement courant.</p>
+    <p>Les journaux techniques et d’authentification suivent les durées prévues par le forfait et les règles du prestataire. Certaines informations strictement nécessaires peuvent être conservées lorsqu’une obligation légale, la prévention de la fraude ou la défense de droits l’impose.</p>
+
+    <h2>8. Suppression du compte</h2>
+    <p>L’utilisateur peut demander la suppression depuis la rubrique Confidentialité de MaVente. L’application demande une réauthentification et deux confirmations. Les données locales ne sont effacées qu’après confirmation de la suppression distante.</p>
+    <p>Une boutique ayant d’autres membres ne peut pas être supprimée par ce parcours. Rolz Digital organise alors un transfert de propriété vers un membre autorisé, après vérification de l’identité et de l’accord des personnes concernées, avant de reprendre la suppression du compte.</p>
+    <p>La procédure externe est disponible sur la page <a href="../account-deletion/">Suppression du compte MaVente</a>. La suppression est définitive et ne constitue pas une simple désactivation.</p>
+
+    <h2>9. Droits et demandes</h2>
+    <p>L’utilisateur peut demander l’accès, l’export, la rectification ou la suppression de ses données depuis l’application ou en écrivant à <a href="mailto:akreguyroland@gmail.com">akreguyroland@gmail.com</a>. Une vérification d’identité proportionnée peut être demandée.</p>
+    <p>Le commerçant est responsable des données concernant ses propres clients qu’il saisit dans MaVente et doit disposer d’un motif légitime pour les utiliser.</p>
+
+    <h2>10. Modifications</h2>
+    <p>Cette politique pourra être mise à jour si les fonctionnalités, prestataires ou pratiques de MaVente changent. La date de mise à jour sera indiquée en haut de cette page.</p>
+  </main>
+  <footer>MaVente · Rolz Digital · Abidjan, Côte d’Ivoire · <a href="mailto:akreguyroland@gmail.com">akreguyroland@gmail.com</a></footer>
+</body>
+</html>
